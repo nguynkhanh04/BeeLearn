@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #E3F2FD; /* Màu xanh pastel nền */
+  overflow-x: hidden;
+}
+
+.App {
+  display: flex;
+  justify-content: center; /* Căn giữa ngang */
+  align-items: center;     /* Căn giữa dọc */
+  min-height: 100vh;       /* Full chiều cao màn hình */
+  width: 100vw;            /* Full chiều rộng màn hình */
+  background-color: #E3F2FD;
+  position: relative;
+  margin: 0;
+  padding: 0;
+}
+
+/* Các ngôi sao vàng má muốn nó lẩn khuất ở dưới */
+.star {
+  position: absolute;
+  color: #FFD54F;
+  font-size: 20px;
+  animation: twinkle 2s infinite ease-in-out;
+  opacity: 0;
+  z-index: 0; 
+}
+
+@keyframes twinkle {
+  0% { transform: scale(0); opacity: 0; }
+  50% { transform: scale(1); opacity: 1; }
+  100% { transform: scale(0); opacity: 0; }
+}
